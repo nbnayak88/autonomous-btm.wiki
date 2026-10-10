@@ -1,0 +1,3 @@
+**Truth**
+
+The SAP LeanIX Inventory is consistently highlighted as the "**single source of truth**" for an organization's architectural data, serving as a **central repository** for all architectural information. This concept of being the ultimate, reliable, and central point of information makes "Truth" a fitting and catchy one-word title for inventory management within SAP LeanIX.], serving as a **central repository** for all architectural information. This concept of being the ultimate, reliable, and central point of information makes "Truth" a fitting and catchy one-word title for inventory management within SAP LeanIX.
