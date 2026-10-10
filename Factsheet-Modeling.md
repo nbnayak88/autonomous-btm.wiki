@@ -24,10 +24,6 @@ Key fact sheet types include:
 
 #### 2. Attributes
 **Attributes** are characteristics that provide additional information about elements in the enterprise architecture. They vary by fact sheet type but often include:
-*   **Lifecycle Information**: Crucial for tracking the stage of an application (e.g., plan, phase in, active, phase out].
-
-#### 2. Attributes
-**Attributes** are characteristics that provide additional information about elements in the enterprise architecture. They vary by fact sheet type but often include:
 *   **Lifecycle Information**: Crucial for tracking the stage of an application (e.g., plan, phase in, active, phase out, end of life), enabling roadmap reports and obsolescence risk identification.
 *   **Criticality and Fit**: For applications, these include **Business Criticality** (how important an application is for business operations), **Functional Fit** (how well it meets business requirements), and **Technical Fit** (how well it meets technology standards). These are often used for application portfolio assessment and rationalization.
 *   **Relation Attributes**: Such as successors and predecessors, which show what items replace others over time, creating visible links for transformation initiatives.
